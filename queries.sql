@@ -1,6 +1,6 @@
 USE expense_tracker;
 
--- 1. Add a few example expenses (safe to run more than once only if you accept duplicates).
+-- 1. Add a few example expenses.
 INSERT INTO expenses (expense_date, category_id, description, amount, payment_method)
 VALUES
   ('2026-12-01', 1, 'Lunch', 120.00, 'UPI'),
