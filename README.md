@@ -1,4 +1,4 @@
-# Personal Expense Tracker – SQL Database
+# Personal Expense Tracker 
 
 A MySQL database project for recording expenses, organizing them by category, setting monthly budgets, and producing spending summaries.
 
@@ -20,5 +20,3 @@ A MySQL database project for recording expenses, organizing them by category, se
 - `schema.sql` – creates the database, tables, relationships, and categories.
 - `queries.sql` – sample records and reporting queries.
 
-## Before publishing
-Run both SQL files on your own MySQL installation. Check the output, add a few expenses of your own, and be ready to explain the joins, grouping, and foreign keys. The sample rows are demonstration data.
